@@ -1,0 +1,13 @@
+{
+  "name": "ai-startups-hiring-index",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily auto-updated tech & AI company hiring velocity index across Greenhouse, Lever, Ashby & Workable. Powered by Apify MCP.",
+  "scripts": {
+    "update": "node scripts/update.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
