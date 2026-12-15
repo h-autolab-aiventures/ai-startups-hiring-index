@@ -5,7 +5,7 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-15T14:37:55.691Z`
+- **Last Updated (UTC):** `2026-12-15T14:38:53.382Z`
 - **Snapshot Date:** `2026-12-15`
 - **Coverage:** **10** live companies (greenhouse, ashby, lever) · **481** open roles sampled · **237** AI roles · **57** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
@@ -14,7 +14,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-15T14:37:55.691Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-15T14:38:53.382Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
