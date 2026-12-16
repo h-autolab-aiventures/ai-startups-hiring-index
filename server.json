@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.h-autolab-aiventures/ai-startups-hiring-index",
+  "title": "ATS Jobs & Hiring Signals (Greenhouse, Ashby, Lever)",
+  "description": "Extract jobs, salaries, tech stacks & hiring deltas from Greenhouse, Lever, Ashby & Workable.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/h-autolab-aiventures/ats-jobs-hiring-signals-scraper",
+  "repository": {
+    "url": "https://github.com/h-autolab-aiventures/ai-startups-hiring-index",
+    "source": "github",
+    "id": "1497904291"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=h-autolab-aiventures/ats-jobs-hiring-signals-scraper"
+    }
+  ]
+}
