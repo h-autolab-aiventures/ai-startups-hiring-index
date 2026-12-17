@@ -5,8 +5,8 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-16T08:00:52.225Z`
-- **Snapshot Date:** `2026-12-16`
+- **Last Updated (UTC):** `2026-12-17T08:03:28.312Z`
+- **Snapshot Date:** `2026-12-17`
 - **Coverage:** **10** live companies (greenhouse, ashby, lever) · **482** open roles sampled · **237** AI roles · **57** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
 
@@ -14,7 +14,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-16T08:00:52.225Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-17T08:03:28.312Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
@@ -23,8 +23,8 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 | **OpenAI** | `ashby` | 50 | 50 (100%) | 2% | `OpenAI`, `Python`, `AI Engineering`, `Kubernetes` | $153K – $600K |
 | **Perplexity** | `ashby` | 50 | 28 (56%) | 0% | `Python`, `LLM`, `Rust`, `AI Agents` | $100K – $485K |
 | **Figma** | `greenhouse` | 50 | 8 (16%) | 0% | `Python`, `SQL`, `AI Agents`, `AI Engineering` | $71K – $376K |
-| **Ramp** | `ashby` | 50 | 8 (16%) | 18% | `Salesforce`, `Python`, `AWS`, `AI Agents` | $60K – $620K |
-| **Datadog** | `greenhouse` | 50 | 7 (14%) | 10% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
+| **Ramp** | `ashby` | 50 | 8 (16%) | 16% | `Salesforce`, `Python`, `AWS`, `AI Agents` | $60K – $440K |
+| **Datadog** | `greenhouse` | 50 | 7 (14%) | 12% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
 | **Stripe** | `greenhouse` | 50 | 2 (4%) | 10% | `Stripe`, `SQL`, `AI Engineering`, `Anthropic` | — |
 | **Palantir** | `lever` | 50 | 2 (4%) | 0% | `Python`, `SQL`, `Java`, `Kafka` | $60K – $200K |
 | **Linear** | `ashby` | 32 | 32 (100%) | 94% | `OpenAI`, `AI Agents`, `GraphQL`, `GCP` | $95K – $320K |
@@ -60,7 +60,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 | Figma | AI Engineer, Internal Tools | Business Operations | San Francisco, CA • New York, NY • United States | unknown | USD 153,000 - 296,000 / year | `AI Engineering`, `LLM`, `RAG` | [Apply](https://boards.greenhouse.io/figma/jobs/6233043004?gh_jid=6233043004#app) |
 | Linear | Senior / Staff Fullstack Engineer | Product | Europe | remote | — | `AI Agents`, `OpenAI`, `TypeScript` | [Apply](https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff/application) |
 | Stripe | Account Executive, Amer Platform (Growth Velocity) | 1652 Platforms - Account Executives (NA) | Chicago, San Francisco, New York | unknown | — | `Stripe` | [Apply](https://stripe.com/jobs/search?gh_jid=8274927#app) |
-| Anthropic | AI Outcomes Manager, Enterprise Tech | Sales | San Francisco, CA \| New York City, NY | unknown | USD 200,000 - 265,000 / year | `AI Engineering`, `LLM`, `Anthropic` | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5454800008#app) |
+| Anthropic | AI Outcomes Manager, Financial Services | Sales | Austin, TX; Chicago, IL; San Francisco, CA \| Seattle, WA \| New York City, NY \| Washington, DC | unknown | USD 200,000 - 265,000 / year | `AI Engineering`, `Anthropic` | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5391062008#app) |
 
 ---
 
