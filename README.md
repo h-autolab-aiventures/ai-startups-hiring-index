@@ -5,26 +5,26 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-18T08:08:22.463Z`
-- **Snapshot Date:** `2026-12-18`
-- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **482** open roles sampled · **237** AI roles · **58** remote roles
+- **Last Updated (UTC):** `2026-12-19T07:51:01.429Z`
+- **Snapshot Date:** `2026-12-19`
+- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **482** open roles sampled · **236** AI roles · **56** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
 
 ---
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-18T08:08:22.463Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-19T07:51:01.429Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
 | **Anthropic** | `greenhouse` | 50 | 50 (100%) | 6% | `Anthropic`, `AI Engineering`, `LLM`, `Python` | $165K – $405K |
 | **Vercel** | `greenhouse` | 50 | 50 (100%) | 10% | `AI Agents`, `OpenAI`, `Next.js`, `AWS` | $70K – $485K |
 | **OpenAI** | `ashby` | 50 | 50 (100%) | 2% | `OpenAI`, `Python`, `AI Engineering`, `Kubernetes` | $153K – $600K |
-| **Perplexity** | `ashby` | 50 | 28 (56%) | 0% | `Python`, `LLM`, `Rust`, `AI Agents` | $100K – $485K |
-| **Figma** | `greenhouse` | 50 | 8 (16%) | 0% | `Python`, `SQL`, `AI Agents`, `AI Engineering` | $71K – $376K |
-| **Ramp** | `ashby` | 50 | 8 (16%) | 18% | `Salesforce`, `Python`, `AWS`, `AI Agents` | $60K – $620K |
-| **Datadog** | `greenhouse` | 50 | 7 (14%) | 10% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
+| **Perplexity** | `ashby` | 50 | 28 (56%) | 0% | `Python`, `Rust`, `LLM`, `AI Agents` | $100K – $485K |
+| **Figma** | `greenhouse` | 50 | 8 (16%) | 0% | `AI Agents`, `AI Engineering`, `LLM`, `Python` | $71K – $376K |
+| **Ramp** | `ashby` | 50 | 8 (16%) | 12% | `Salesforce`, `Python`, `AWS`, `SQL` | £60K – £620K |
+| **Datadog** | `greenhouse` | 50 | 6 (12%) | 12% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
 | **Stripe** | `greenhouse` | 50 | 2 (4%) | 10% | `Stripe`, `SQL`, `AI Engineering`, `Anthropic` | — |
 | **Palantir** | `lever` | 50 | 2 (4%) | 0% | `Python`, `SQL`, `Java`, `Kafka` | $60K – $200K |
 | **Linear** | `ashby` | 32 | 32 (100%) | 94% | `OpenAI`, `AI Agents`, `GraphQL`, `GCP` | $95K – $320K |
