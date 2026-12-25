@@ -5,8 +5,8 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-24T08:14:27.071Z`
-- **Snapshot Date:** `2026-12-24`
+- **Last Updated (UTC):** `2026-12-25T08:14:35.462Z`
+- **Snapshot Date:** `2026-12-25`
 - **Coverage:** **10** live companies (greenhouse, ashby, lever) · **480** open roles sampled · **237** AI roles · **53** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
 
@@ -14,7 +14,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-24T08:14:27.071Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-25T08:14:35.462Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
@@ -39,7 +39,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
 | Figma | AI Applied Scientist | Engineering | San Francisco, CA • New York, NY • United States | unknown | USD 153,000 - 376,000 / year | `AI Engineering`, `PyTorch`, `JAX` | [Apply](https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004#app) |
 | Linear | Senior / Staff Product Engineer | Product | North America | remote | USD 240,000 - 320,000 / year | `AI Agents`, `OpenAI`, `TypeScript` | [Apply](https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e/application) |
-| Stripe | Account Executive, AI Sales | 1654 Account Executives (AI) | San Francisco, CA | unknown | — | `AI Engineering`, `OpenAI`, `Anthropic` | [Apply](https://stripe.com/jobs/search?gh_jid=8138044#app) |
+| Stripe | Account Executive, AI Sales | 1654 Account Executives (AI) | San Francisco, CA | unknown | — | `AI Engineering`, `OpenAI`, `Anthropic` | [Apply](https://stripe.com/jobs/search?gh_jid=8332467#app) |
 | Anthropic | Account Executive, AI Native | Sales | New York City, NY; San Francisco, CA \| New York City, NY | unknown | USD 222,800 - 290,000 / year | `AI Engineering`, `LLM`, `Anthropic` | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/4461450008#app) |
 | Vercel | Developer Experiences Manager | Marketing | Hybrid - London | hybrid | GBP 70,000 - 97,000 / year | `AI Agents`, `OpenAI`, `Next.js` | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6270483004#app) |
 | Datadog | AI Research Scientist - Datadog AI Research | Dev Eng | New York, New York, USA; Pittsburgh, Pennsylvania, USA | unknown | USD 320,000 - 400,000 / year | `AI Engineering`, `PyTorch`, `TensorFlow` | [Apply](https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669#app) |
@@ -49,7 +49,7 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 | Palantir | Backend Software Engineer - Application Development | — | New York, NY | hybrid | USD 135,000 - 200,000 / year | `Python`, `Rust`, `Java` | [Apply](https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb/apply) |
 | Figma | AI Engineer | Business Operations | San Francisco, CA • New York, NY • United States | unknown | USD 153,000 - 296,000 / year | `AI Engineering`, `AI Agents`, `Python` | [Apply](https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004#app) |
 | Linear | Product Engineer | Product | North America | remote | USD 174,000 - 245,000 / year | `AI Agents`, `OpenAI`, `TypeScript` | [Apply](https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b/application) |
-| Stripe | Account Executive, AI Sales | 1654 Account Executives (AI) | San Francisco, CA | unknown | — | `AI Engineering`, `OpenAI`, `Anthropic` | [Apply](https://stripe.com/jobs/search?gh_jid=8332467#app) |
+| Stripe | Account Executive, AI Sales | 1654 Account Executives (AI) | San Francisco, CA | unknown | — | `AI Engineering`, `OpenAI`, `Anthropic` | [Apply](https://stripe.com/jobs/search?gh_jid=8138044#app) |
 | Anthropic | AI Infrastructure Operations, Demand Planning | Software Engineering - Infrastructure | San Francisco, CA \| New York City, NY | unknown | USD 320,000 - 405,000 / year | `AI Engineering`, `Anthropic`, `Python` | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5382750008#app) |
 | Vercel | Engineering Manager | Engineering | Hybrid - San Francisco, New York City | hybrid | USD 226,000 - 325,000 / year | `AI Agents`, `OpenAI` | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6115908004#app) |
 | Datadog | AI Research Engineer - Datadog AI Research | Dev Eng | Paris, France | unknown | — | `AI Engineering`, `PyTorch`, `JAX` | [Apply](https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969#app) |
