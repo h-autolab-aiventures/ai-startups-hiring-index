@@ -5,16 +5,16 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-28T08:30:28.213Z`
-- **Snapshot Date:** `2026-12-28`
-- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **480** open roles sampled · **237** AI roles · **53** remote roles
+- **Last Updated (UTC):** `2026-12-29T08:13:55.222Z`
+- **Snapshot Date:** `2026-12-29`
+- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **481** open roles sampled · **238** AI roles · **54** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
 
 ---
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-28T08:30:28.213Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-29T08:13:55.222Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
@@ -27,13 +27,13 @@ Daily auto-updated hiring velocity benchmark across leading tech & AI companies 
 | **Datadog** | `greenhouse` | 50 | 5 (10%) | 14% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
 | **Stripe** | `greenhouse` | 50 | 3 (6%) | 10% | `Stripe`, `SQL`, `AI Engineering`, `Anthropic` | — |
 | **Palantir** | `lever` | 50 | 2 (4%) | 0% | `Python`, `SQL`, `Java`, `Kafka` | $60K – $200K |
-| **Linear** | `ashby` | 30 | 30 (100%) | 90% | `OpenAI`, `AI Agents`, `GraphQL`, `GCP` | $95K – $320K |
+| **Linear** | `ashby` | 31 | 31 (100%) | 90% | `OpenAI`, `AI Agents`, `GraphQL`, `GCP` | $95K – $320K |
 
 ---
 
 ## Sample Latest AI & Engineering Roles
 
-> Showing 24 highlighted AI & engineering roles across tracked companies. See [`data/hiring-index.json`](./data/hiring-index.json) for all **480** normalized job records.
+> Showing 24 highlighted AI & engineering roles across tracked companies. See [`data/hiring-index.json`](./data/hiring-index.json) for all **481** normalized job records.
 
 | Company | Role | Department | Location | Workplace | Salary Range | Tech / AI Signals | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
