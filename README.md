@@ -5,23 +5,23 @@
 
 Daily auto-updated hiring velocity benchmark across leading tech & AI companies on **Greenhouse, Ashby, Lever, and Workable** — tracking open roles sampled, AI role density, remote %, disclosed salary bands, and extracted tech stack signals.
 
-- **Last Updated (UTC):** `2026-12-30T08:13:29.060Z`
-- **Snapshot Date:** `2026-12-30`
-- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **481** open roles sampled · **238** AI roles · **54** remote roles
+- **Last Updated (UTC):** `2026-12-31T08:16:04.926Z`
+- **Snapshot Date:** `2026-12-31`
+- **Coverage:** **10** live companies (greenhouse, ashby, lever) · **481** open roles sampled · **239** AI roles · **54** remote roles
 - **Raw JSON Feed:** [`data/hiring-index.json`](./data/hiring-index.json)
 
 ---
 
 ## AI & Tech Hiring Velocity Leaderboard
 
-> Updated `2026-12-30T08:13:29.060Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
+> Updated `2026-12-31T08:16:04.926Z` · Up to 50 open roles sampled per company board via [`scripts/update.mjs`](./scripts/update.mjs).
 
 | Company | ATS | Open Roles Sampled | AI Roles | Remote % | Top Tech Signals | Sample Salary Range |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
 | **Anthropic** | `greenhouse` | 50 | 50 (100%) | 6% | `Anthropic`, `AI Engineering`, `LLM`, `Python` | $165K – $405K |
 | **Vercel** | `greenhouse` | 50 | 50 (100%) | 10% | `AI Agents`, `OpenAI`, `Next.js`, `AWS` | $70K – $485K |
 | **OpenAI** | `ashby` | 50 | 50 (100%) | 2% | `OpenAI`, `Python`, `AI Engineering`, `Kubernetes` | $153K – $600K |
-| **Perplexity** | `ashby` | 50 | 30 (60%) | 0% | `Python`, `AI Agents`, `LLM`, `Rust` | $100K – $485K |
+| **Perplexity** | `ashby` | 50 | 31 (62%) | 0% | `Python`, `AI Agents`, `LLM`, `AI Engineering` | $100K – $485K |
 | **Ramp** | `ashby` | 50 | 9 (18%) | 10% | `Salesforce`, `Python`, `AWS`, `AI Agents` | £60K – £620K |
 | **Figma** | `greenhouse` | 50 | 8 (16%) | 0% | `AI Agents`, `AI Engineering`, `LLM`, `Python` | $71K – $376K |
 | **Datadog** | `greenhouse` | 50 | 5 (10%) | 14% | `AI Agents`, `Python`, `AI Engineering`, `CUDA` | $54K – $400K |
